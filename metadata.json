@@ -1,0 +1,6 @@
+{
+  "name": "Narayana Medical",
+  "description": "Committed to making healthcare accessible and affordable. Count on us for genuine medicines, honest pricing, and care you can trust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,2180 @@
+{
+  "brand": "Narayana Medical",
+  "logo": "/assets/aistudio/Glossy_Medical_Narayana_Crest_f502287a.png",
+  "products": [
+    {
+      "id": "nm-001",
+      "slug": "zalim-lotion-10ml",
+      "name": "ZALIM LOTION",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/nm-001_zalim-lotion.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-002",
+      "slug": "dettol-125ml",
+      "name": "DETTOL",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/dettol-125ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-003",
+      "slug": "dettol-60ml",
+      "name": "DETTOL",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/dettol-60ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-004",
+      "slug": "dettol-sanitizer-47ml",
+      "name": "DETTOL SANITIZER",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/dettol-sanitizer-47ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-005",
+      "slug": "d-lal-tail-100ml",
+      "name": "D.LAL TAIL",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/nm-005_d-lal-tail.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-006",
+      "slug": "himalaya-neem-facewash-50ml",
+      "name": "HIMALAYA NEEM FACEWASH",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/himalaya-neem-facewash-50ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-007",
+      "slug": "navratan-oil-green-100ml",
+      "name": "NAVRATAN OIL GREEN",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/nm-007_navratan-oil-green.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-008",
+      "slug": "navratan-oil-red-100ml",
+      "name": "NAVRATAN OIL RED",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/navratan-oil-red-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-009",
+      "slug": "d-gripe-water-125ml",
+      "name": "D.GRIPE WATER",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/nm-009_d-gripe-water.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-010",
+      "slug": "himalaya-baby-oil-200ml",
+      "name": "HIMALAYA BABY OIL",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/himalaya-baby-oil-200ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-011",
+      "slug": "good-health-cap",
+      "name": "GOOD HEALTH CAP",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/good-health-cap.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-012",
+      "slug": "zandu-blam-8ml",
+      "name": "ZANDU BLAM",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/zandu-blam-8ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-013",
+      "slug": "zandu-blam-ultra-8ml-8ml",
+      "name": "ZANDU BLAM ULTRA 8ML",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/zandu-blam-ultra-8ml-8ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-014",
+      "slug": "vicks-baby-rub-10gm",
+      "name": "VICKS BABY RUB",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/vicks-baby-rub-10gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-015",
+      "slug": "tiger-balam-8gm",
+      "name": "TIGER BALAM",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/tiger-balam-8gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-016",
+      "slug": "moov-oint-10gm",
+      "name": "MOOV OINT",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/moov-oint-10gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-017",
+      "slug": "moov-oint-20gm",
+      "name": "MOOV OINT",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/moov-oint-20gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-018",
+      "slug": "moov-oint-30gm",
+      "name": "MOOV OINT",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/moov-oint-30gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-019",
+      "slug": "moov-spray-15gm",
+      "name": "MOOV SPRAY",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/moov-spray-15gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-020",
+      "slug": "hajmola-bottle-regular-120-tab",
+      "name": "HAJMOLA BOTTLE-REGULAR",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/hajmola-bottle-regular-120-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-021",
+      "slug": "hajmola-regular-jar",
+      "name": "HAJMOLA REGULAR",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/hajmola-regular-jar.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-022",
+      "slug": "hajmola-imli-160-jar-160pcs",
+      "name": "HAJMOLA IMLI 160 JAR",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/hajmola-imli-160-jar-160pcs.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-023",
+      "slug": "hajmola-chatkola-candy",
+      "name": "HAJMOLA CHATKOLA CANDY",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/nm-023_hajmola-chatkola-candy.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-024",
+      "slug": "vicks-toffee-jar",
+      "name": "VICKS TOFFEE",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/vicks-toffee-jar.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-025",
+      "slug": "vicks-inhaler-1unit",
+      "name": "VICKS INHALER",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/vicks-inhaler-1unit.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-026",
+      "slug": "himalaya-baby-wipes-shishu-72pcs",
+      "name": "HIMALAYA BABY WIPES SHISHU",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/himalaya-baby-wipes-shishu-72pcs.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-027",
+      "slug": "gulabari-60ml",
+      "name": "GULABARI",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/nm-027_gulabari.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-028",
+      "slug": "d-honitus-100ml",
+      "name": "D.HONITUS",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/d-honitus-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-029",
+      "slug": "dettol-soap-10-mrp-1pcs",
+      "name": "DETTOL SOAP-10 MRP",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/dettol-soap-10-mrp-1pcs.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-030",
+      "slug": "veet-30gm",
+      "name": "VEET",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/veet-30gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-031",
+      "slug": "d-trifala-churana-120gm",
+      "name": "D.TRIFALA CHURANA",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/d-trifala-churana-120gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-032",
+      "slug": "sensodyne-brush",
+      "name": "SENSODYNE BRUSH",
+      "category": "Oral Care",
+      "image": "/images/products/sensodyne-brush.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-033",
+      "slug": "bonne-silicon-nipple",
+      "name": "BONNE SILICON NIPPLE",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/nm-033_bonne-silicon-nipple.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-034",
+      "slug": "allout-liquid",
+      "name": "ALLOUT LIQUID",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/nm-034_allout-liquid.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-035",
+      "slug": "good-night-flash-liquid-1-1",
+      "name": "GOOD NIGHT FLASH LIQUID",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/nm-035_good-night-flash-liquid.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-036",
+      "slug": "wishper-choice-xl-7s",
+      "name": "WISHPER CHOICE XL",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/nm-036_wishper-choice-xl.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-037",
+      "slug": "proease-napkin-big",
+      "name": "PROEASE NAPKIN BIG",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/nm-037_proease-napkin-big.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-038",
+      "slug": "proease-napkin-small",
+      "name": "PROEASE NAPKIN SMALL",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/proease-napkin-small.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-039",
+      "slug": "stayfree-s-cottony-xl-18-pad",
+      "name": "STAYFREE S.COTTONY XL",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/stayfree-s-cottony-xl-18-pad.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-040",
+      "slug": "wishper-ultra-xl-7pad",
+      "name": "WISHPER ULTRA XL",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/wishper-ultra-xl-7pad.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-041",
+      "slug": "strepsils-224-jar-200p",
+      "name": "STREPSILS-224 JAR",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/strepsils-224-jar-200p.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-042",
+      "slug": "himalaya-lip-balm-5gm",
+      "name": "HIMALAYA LIP BALM",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/nm-042_himalaya-lip-balm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-043",
+      "slug": "lactogen-1no-pro-400gm",
+      "name": "LACTOGEN 1NO. PRO",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/nm-043_lactogen-1-pro.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-044",
+      "slug": "lactogen-2no-pro-400gm",
+      "name": "LACTOGEN 2NO. PRO",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/nm-044_lactogen-2-pro.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-045",
+      "slug": "lactogen-3no-pro-400gm",
+      "name": "LACTOGEN 3NO. PRO",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/nm-045_lactogen-3-pro.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-046",
+      "slug": "lactogen-4no-pro-400gm",
+      "name": "LACTOGEN 4NO. PRO",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/lactogen-4no-pro-400gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-047",
+      "slug": "d-chywanprash-spl-1kg",
+      "name": "D.CHYWANPRASH SPL",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/d-chywanprash-spl-1kg.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-048",
+      "slug": "durex-air-3pcs",
+      "name": "DUREX AIR",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/durex-air-3pcs.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-054",
+      "slug": "kamasutra-l-l-3s-3s",
+      "name": "KAMASUTRA L/L 3S",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/kamasutra-l-l-3s-3s.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-055",
+      "slug": "kamasutra-l-l-20pcs",
+      "name": "KAMASUTRA L/L",
+      "category": "Personal, Feminine & Home Hygiene",
+      "image": "/images/products/kamasutra-l-l-20pcs.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-056",
+      "slug": "iodex-blam-regular-16gm",
+      "name": "IODEX BLAM REGULAR",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/iodex-blam-regular-16gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-057",
+      "slug": "b-isabgol-bhusi-100gm",
+      "name": "B.ISABGOL BHUSI",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/b-isabgol-bhusi-100gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-058",
+      "slug": "b-mahanarayan-tel-50-ml-50ml",
+      "name": "B.MAHANARAYAN TEL 50 ML",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/b-mahanarayan-tel-50-ml-50ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-059",
+      "slug": "b-mahanarayan-tel-100-ml-100ml",
+      "name": "B.MAHANARAYAN TEL 100 ML",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/b-mahanarayan-tel-100-ml-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-060",
+      "slug": "sensodyne-fresh-gel-75gm",
+      "name": "SENSODYNE FRESH GEL",
+      "category": "Oral Care",
+      "image": "/images/products/sensodyne-fresh-gel-75gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-061",
+      "slug": "sensodyne-rapid-relif-80gm",
+      "name": "SENSODYNE RAPID RELIF",
+      "category": "Oral Care",
+      "image": "/images/products/sensodyne-rapid-relif-80gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-062",
+      "slug": "surya-manjan-100gm",
+      "name": "SURYA MANJAN",
+      "category": "Oral Care",
+      "image": "/images/products/nm-062_surya-manjan.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-063",
+      "slug": "agro-tooth-powder-100gm-100gm",
+      "name": "AGRO TOOTH POWDER 100GM",
+      "category": "Oral Care",
+      "image": "/images/products/nm-063_agro-tooth-powder.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-064",
+      "slug": "pampers-xl2",
+      "name": "PAMPERS",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/pampers-xl2.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-065",
+      "slug": "pampers-l2",
+      "name": "PAMPERS",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/pampers-l2.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-066",
+      "slug": "pampers-m2",
+      "name": "PAMPERS",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/pampers-m2.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-067",
+      "slug": "nan-pro-1-400gm",
+      "name": "NAN PRO 1",
+      "category": "Baby Care & Infant Nutrition",
+      "image": "/images/products/nan-pro-1-400gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-068",
+      "slug": "talli",
+      "name": "TALLI",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-068_talli.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-069",
+      "slug": "skin-fruit-10gm",
+      "name": "SKIN FRUIT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/nm-069_skin-fruit.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-070",
+      "slug": "tiger-king",
+      "name": "TIGER KING",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/tiger-king.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-071",
+      "slug": "mediker-shampoo-pouch-10pouch",
+      "name": "MEDIKER SHAMPOO POUCH",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/nm-071_mediker-shampoo-pouch.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-072",
+      "slug": "telvas-h-40-12-5mg-tab-15",
+      "name": "TELVAS H 40/12.5MG TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/telvas-h-40-12-5mg-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-073",
+      "slug": "telmikind-h-tab-10",
+      "name": "TELMIKIND H TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/telmikind-h-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-074",
+      "slug": "telmikind-h-80mg-tab-10",
+      "name": "TELMIKIND H 80MG TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/telmikind-h-80mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-075",
+      "slug": "telmikind-am-tab-10",
+      "name": "TELMIKIND AM TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/telmikind-am-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-076",
+      "slug": "gasex-tab-1",
+      "name": "GASEX TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/gasex-tab-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-077",
+      "slug": "liv-52-tab-1",
+      "name": "LIV 52 TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/liv-52-tab-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-078",
+      "slug": "betnovate-c-oint-30gm-30gm",
+      "name": "BETNOVATE C OINT 30GM",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/betnovate-c-oint-30gm-30gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-079",
+      "slug": "betnovate-gm-cream-1",
+      "name": "BETNOVATE GM CREAM",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/betnovate-gm-cream-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-080",
+      "slug": "lobate-gm-small-1",
+      "name": "LOBATE GM SMALL",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/lobate-gm-small-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-081",
+      "slug": "soframycin-ont-30gm-30gm",
+      "name": "SOFRAMYCIN ONT 30GM",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/soframycin-ont-30gm-30gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-082",
+      "slug": "thrombophob-ont-1",
+      "name": "THROMBOPHOB ONT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/thrombophob-ont-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-083",
+      "slug": "cyra-d-cap-10",
+      "name": "CYRA D CAP",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/cyra-d-cap-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-084",
+      "slug": "telma-am-tab-10",
+      "name": "TELMA AM TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/telma-am-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-085",
+      "slug": "thyronorm-25mg-tab-1",
+      "name": "THYRONORM 25MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/thyronorm-25mg-tab-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-086",
+      "slug": "unwanted-kit-1",
+      "name": "UNWANTED KIT",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-086_unwanted-kit.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-087",
+      "slug": "avil-25mg-75",
+      "name": "AVIL 25MG",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/avil-25mg-75.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-088",
+      "slug": "avil-2ml-inj-box",
+      "name": "AVIL 2ML INJ",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-088_avil-2ml-inj.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-089",
+      "slug": "doxinate-tab-30",
+      "name": "DOXINATE TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/doxinate-tab-30.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-090",
+      "slug": "shelcal-xt-tab-15",
+      "name": "SHELCAL XT TAB",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/shelcal-xt-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-091",
+      "slug": "dulcoflex-suposetry-ped-1",
+      "name": "DULCOFLEX SUPOSETRY PED",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/nm-091_dulcoflex-suposetry-ped.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-092",
+      "slug": "enterogermina-syp-5ml-5ml",
+      "name": "ENTEROGERMINA SYP 5ML",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/enterogermina-syp-5ml-5ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-093",
+      "slug": "ulgel-170ml-syp-170ml",
+      "name": "ULGEL 170ML SYP",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/ulgel-170ml-syp-170ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-094",
+      "slug": "reheptin-syp-100ml",
+      "name": "REHEPTIN SYP",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/reheptin-syp-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-095",
+      "slug": "zifi-200mg-tab-10",
+      "name": "ZIFI 200MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/zifi-200mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-096",
+      "slug": "nise-tab-15",
+      "name": "NISE TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/nise-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-097",
+      "slug": "deriphylin-300mg-retard-tab-30",
+      "name": "DERIPHYLIN 300MG RETARD TAB",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/deriphylin-300mg-retard-tab-30.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-098",
+      "slug": "itone-drop-1",
+      "name": "ITONE DROP",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/nm-098_itone-drop.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-099",
+      "slug": "metrogyl-200mg-tab-15",
+      "name": "METROGYL 200MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/metrogyl-200mg-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-100",
+      "slug": "digene-gel-orange-200ml-200ml",
+      "name": "DIGENE GEL ORANGE 200ML",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/digene-gel-orange-200ml-200ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-101",
+      "slug": "duphalac-syp-150ml",
+      "name": "DUPHALAC SYP",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/duphalac-syp-150ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-102",
+      "slug": "mucaine-gel-syrup-1",
+      "name": "MUCAINE GEL (SYRUP)",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/mucaine-gel-syrup-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-103",
+      "slug": "cypon-syp-200ml-200ml",
+      "name": "CYPON SYP 200ML",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/cypon-syp-200ml-200ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-104",
+      "slug": "asthakind-syp-100ml-100ml",
+      "name": "ASTHAKIND SYP 100ML",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/asthakind-syp-100ml-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-105",
+      "slug": "asthakind-ls-syp-100ml",
+      "name": "ASTHAKIND LS SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/asthakind-ls-syp-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-106",
+      "slug": "asthakind-dx-syp-100ml-100ml",
+      "name": "ASTHAKIND DX SYP 100ML",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/asthakind-dx-syp-100ml-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-107",
+      "slug": "superspas-tab-10",
+      "name": "SUPERSPAS TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/superspas-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-108",
+      "slug": "zedex-syp-100ml-100ml",
+      "name": "ZEDEX SYP 100ML",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/zedex-syp-100ml-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-109",
+      "slug": "bro-zedex-syp-100ml-100ml",
+      "name": "BRO ZEDEX SYP 100ML",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/bro-zedex-syp-100ml-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-110",
+      "slug": "benadryl-syp-150ml",
+      "name": "BENADRYL SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/benadryl-syp-150ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-111",
+      "slug": "ascoril-syrup-100ml",
+      "name": "ASCORIL (SYRUP)",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/ascoril-syrup-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-112",
+      "slug": "asthakind-ls-junior-syp-60ml",
+      "name": "ASTHAKIND LS JUNIOR SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/asthakind-ls-junior-syp-60ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-113",
+      "slug": "ostocalcium-syp-200ml",
+      "name": "OSTOCALCIUM SYP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/ostocalcium-syp-200ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-114",
+      "slug": "foracort-200-rotacap-1",
+      "name": "FORACORT 200 ROTACAP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/foracort-200-rotacap-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-115",
+      "slug": "thyronorm-100mg-tab-1",
+      "name": "THYRONORM 100MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/thyronorm-100mg-tab-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-116",
+      "slug": "thyronorm-125mcg-tab-100",
+      "name": "THYRONORM 125MCG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/thyronorm-125mcg-tab-100.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-117",
+      "slug": "eltroxin-75mg-tab-100",
+      "name": "ELTROXIN 75MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/eltroxin-75mg-tab-100.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-118",
+      "slug": "calpol-syp-250mg-60ml",
+      "name": "CALPOL SYP 250MG",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/calpol-syp-250mg-60ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-119",
+      "slug": "hexidine-mw-80ml-80ml",
+      "name": "HEXIDINE MW 80ML",
+      "category": "Oral Care",
+      "image": "/images/products/hexidine-mw-80ml-80ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-120",
+      "slug": "hexidine-mw-160ml-160ml",
+      "name": "HEXIDINE MW 160ML",
+      "category": "Oral Care",
+      "image": "/images/products/hexidine-mw-160ml-160ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-121",
+      "slug": "sinarest-tab-10",
+      "name": "SINAREST TAB",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/sinarest-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-122",
+      "slug": "meftal-spas-syp-60ml",
+      "name": "MEFTAL SPAS SYP",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/meftal-spas-syp-60ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-123",
+      "slug": "vertigon-tab-10",
+      "name": "VERTIGON TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/vertigon-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-124",
+      "slug": "vertin-16mg-tab-10",
+      "name": "VERTIN 16MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/vertin-16mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-125",
+      "slug": "dytor-plus-5mg-tab-10",
+      "name": "DYTOR PLUS 5MG TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/dytor-plus-5mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-126",
+      "slug": "grilinctus-100ml-syp-100ml",
+      "name": "GRILINCTUS 100ML SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/grilinctus-100ml-syp-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-127",
+      "slug": "grilintus-dx-syp-100ml",
+      "name": "GRILINTUS DX SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/grilintus-dx-syp-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-128",
+      "slug": "quadriderm-rf-ont-5gm",
+      "name": "QUADRIDERM RF ONT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/quadriderm-rf-ont-5gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-129",
+      "slug": "silverex-ionic-cream-10gm",
+      "name": "SILVEREX IONIC CREAM",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/silverex-ionic-cream-10gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-130",
+      "slug": "volini-spray-40gm-40gm",
+      "name": "VOLINI SPRAY 40GM",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/volini-spray-40gm-40gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-131",
+      "slug": "volini-gel-20gm-20gm",
+      "name": "VOLINI GEL 20GM",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/volini-gel-20gm-20gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-132",
+      "slug": "aciloc-inj-2ml",
+      "name": "ACILOC INJ",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/aciloc-inj-2ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-133",
+      "slug": "dynapar-aq-amp-1",
+      "name": "DYNAPAR AQ AMP",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/dynapar-aq-amp-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-134",
+      "slug": "megaheal-gel-ont-15gm",
+      "name": "MEGAHEAL GEL ONT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/megaheal-gel-ont-15gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-135",
+      "slug": "zincovit-tab-15",
+      "name": "ZINCOVIT TAB",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/zincovit-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-136",
+      "slug": "zincovit-drops-1",
+      "name": "ZINCOVIT DROPS",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/zincovit-drops-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-137",
+      "slug": "glycomet-gp2-tab-10",
+      "name": "GLYCOMET GP2 TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/glycomet-gp2-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-138",
+      "slug": "akt-4-tab-4",
+      "name": "AKT 4 TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-138_akt-4-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-139",
+      "slug": "akurit-4-10",
+      "name": "AKURIT 4",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-139_akurit-4.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-140",
+      "slug": "akurit-3-10",
+      "name": "AKURIT 3",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-140_akurit-3.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-141",
+      "slug": "bactrim-ds-tab-10",
+      "name": "BACTRIM DS TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/bactrim-ds-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-142",
+      "slug": "neosporin-eye-ont-10gm",
+      "name": "NEOSPORIN EYE ONT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/neosporin-eye-ont-10gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-143",
+      "slug": "urispas-tab-15",
+      "name": "URISPAS TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/urispas-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-144",
+      "slug": "primolut-n-tab-10",
+      "name": "PRIMOLUT N TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-144_primolut-n-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-145",
+      "slug": "allegra-m-tab-10",
+      "name": "ALLEGRA M TAB",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/allegra-m-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-146",
+      "slug": "nasoclear-drop-1",
+      "name": "NASOCLEAR DROP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/nasoclear-drop-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-147",
+      "slug": "practin-4mg-tab-10",
+      "name": "PRACTIN 4MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/practin-4mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-148",
+      "slug": "zerodol-sp-tab-10",
+      "name": "ZERODOL SP TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/zerodol-sp-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-149",
+      "slug": "zerodol-th4-tab-10",
+      "name": "ZERODOL TH4 TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/zerodol-th4-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-150",
+      "slug": "zerodol-mr-tab-10",
+      "name": "ZERODOL MR TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/zerodol-mr-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-151",
+      "slug": "augmentin-duo-625mg-10tab",
+      "name": "AUGMENTIN DUO 625MG",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/augmentin-duo-625mg-10tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-152",
+      "slug": "calpol-tab-15",
+      "name": "CALPOL TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/calpol-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-153",
+      "slug": "calpol-650mg-tab-15",
+      "name": "CALPOL 650MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/calpol-650mg-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-154",
+      "slug": "odoxil-500mg-tab-10",
+      "name": "ODOXIL 500MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-154_odoxil-500mg-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-155",
+      "slug": "amlokind-at-tab-10",
+      "name": "AMLOKIND AT TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/amlokind-at-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-156",
+      "slug": "evion-400mg-cap-10",
+      "name": "EVION 400MG CAP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/evion-400mg-cap-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-157",
+      "slug": "montair-lc-tab-10",
+      "name": "MONTAIR LC TAB",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/montair-lc-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-158",
+      "slug": "naxdom-500mg-tab-10",
+      "name": "NAXDOM 500MG TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/naxdom-500mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-159",
+      "slug": "limcee-tab-15",
+      "name": "LIMCEE TAB",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/limcee-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-160",
+      "slug": "betnesol-tab-20",
+      "name": "BETNESOL TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/betnesol-tab-20.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-161",
+      "slug": "anafortan-tab-15",
+      "name": "ANAFORTAN TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/anafortan-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-162",
+      "slug": "emeset-4mg-tab-10",
+      "name": "EMESET 4MG TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/emeset-4mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-163",
+      "slug": "ondem-md4mg-tab-10",
+      "name": "ONDEM MD4MG TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/ondem-md4mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-164",
+      "slug": "lumerax-80mg-tab-6",
+      "name": "LUMERAX 80MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/lumerax-80mg-tab-6.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-165",
+      "slug": "lariago-tab-10",
+      "name": "LARIAGO TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/lariago-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-166",
+      "slug": "ciplox-500mg-tab-10",
+      "name": "CIPLOX 500MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/ciplox-500mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-167",
+      "slug": "sumo-tab-15",
+      "name": "SUMO TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/sumo-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-168",
+      "slug": "ecosprin-av-75-20cap-10",
+      "name": "ECOSPRIN AV 75/20CAP",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/ecosprin-av-75-20cap-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-169",
+      "slug": "amlovas-5mg-tab-15",
+      "name": "AMLOVAS 5MG TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/amlovas-5mg-tab-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-170",
+      "slug": "duolin-respules-1",
+      "name": "DUOLIN RESPULES",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/duolin-respules-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-171",
+      "slug": "budecort-0-5mg-respules-2ml",
+      "name": "BUDECORT 0.5MG RESPULES",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/budecort-0-5mg-respules-2ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-172",
+      "slug": "levolin-0-31-respules-2-5ml",
+      "name": "LEVOLIN 0.31 RESPULES",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/levolin-0-31-respules-2-5ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-173",
+      "slug": "asthalin-respules-2-5ml",
+      "name": "ASTHALIN RESPULES",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/asthalin-respules-2-5ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-174",
+      "slug": "lox-2-jelly-20gm",
+      "name": "LOX 2% JELLY",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/lox-2-jelly-20gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-175",
+      "slug": "omnacortil-10mg-10",
+      "name": "OMNACORTIL 10MG",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/omnacortil-10mg-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-176",
+      "slug": "omnacortil-20mg-10",
+      "name": "OMNACORTIL 20MG",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/omnacortil-20mg-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-177",
+      "slug": "norflox-tz-tab-10",
+      "name": "NORFLOX TZ TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/norflox-tz-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-178",
+      "slug": "neostep-tab-10",
+      "name": "NEOSTEP TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-178_neostep-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-179",
+      "slug": "lomofen-tab-20",
+      "name": "LOMOFEN TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/lomofen-tab-20.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-180",
+      "slug": "lomotil-tab-20",
+      "name": "LOMOTIL TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/nm-180_lomotil-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-181",
+      "slug": "bett-amp-1",
+      "name": "BETT AMP",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/bett-amp-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-182",
+      "slug": "drotin-m-tab-10",
+      "name": "DROTIN M TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/drotin-m-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-183",
+      "slug": "becosules-cap-20",
+      "name": "BECOSULES CAP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/becosules-cap-20.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-184",
+      "slug": "udiliv-300mg-tab-10",
+      "name": "UDILIV 300MG TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/udiliv-300mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-185",
+      "slug": "tryptomer-10mg-30",
+      "name": "TRYPTOMER 10MG",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-185_tryptomer-10mg.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-186",
+      "slug": "tryptomer-25mg-tab-15",
+      "name": "TRYPTOMER 25MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-186_tryptomer-25mg-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-187",
+      "slug": "neurobion-fort-tab-10",
+      "name": "NEUROBION FORT (TAB)",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/neurobion-fort-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-188",
+      "slug": "glimestar-m1-15",
+      "name": "GLIMESTAR M1",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/glimestar-m1-15.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-189",
+      "slug": "glimestar-m2-tab-10",
+      "name": "GLIMESTAR M2 TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/glimestar-m2-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-190",
+      "slug": "zoryl-m1-forte-tab-10",
+      "name": "ZORYL M1 FORTE TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/zoryl-m1-forte-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-191",
+      "slug": "zoryl-m2-forte-tab-10",
+      "name": "ZORYL M2 FORTE TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/zoryl-m2-forte-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-192",
+      "slug": "norflox-400mg-tab-10",
+      "name": "NORFLOX 400MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/norflox-400mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-193",
+      "slug": "telvas-40mg-tab-10",
+      "name": "TELVAS 40MG TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/telvas-40mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-194",
+      "slug": "ozomet-pg1-tab-10",
+      "name": "OZOMET PG1 TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/ozomet-pg1-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-195",
+      "slug": "ozomet-pg2-tab-10",
+      "name": "OZOMET PG2 TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/ozomet-pg2-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-196",
+      "slug": "udapa-trio-10",
+      "name": "UDAPA TRIO",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/udapa-trio-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-197",
+      "slug": "paxidep-cr-12-5mg-tab-10",
+      "name": "PAXIDEP CR 12.5MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-197_paxidep-cr-12-5mg-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-198",
+      "slug": "dulcoflex-sup-adult-1-5-1-5",
+      "name": "DULCOFLEX SUP ADULT 1*5",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/dulcoflex-sup-adult-1-5-1-5.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-199",
+      "slug": "threptin-bis-1",
+      "name": "THREPTIN BIS",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/threptin-bis-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-200",
+      "slug": "thyrox-125mg-tab-100",
+      "name": "THYROX 125MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/thyrox-125mg-tab-100.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-201",
+      "slug": "lasix-inj-1",
+      "name": "LASIX INJ",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/lasix-inj-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-202",
+      "slug": "voveran-gel-30gm-30gm",
+      "name": "VOVERAN GEL 30GM",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/voveran-gel-30gm-30gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-203",
+      "slug": "met-xl-50mg-tab-10",
+      "name": "MET XL 50MG TAB",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/met-xl-50mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-204",
+      "slug": "fertyl-tab-10",
+      "name": "FERTYL TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/fertyl-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-205",
+      "slug": "pan-40-mg-tab-10",
+      "name": "PAN 40 MG TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/pan-40-mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-206",
+      "slug": "cystone-tab-1",
+      "name": "CYSTONE TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/cystone-tab-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-207",
+      "slug": "a-to-z-ns-drop-1",
+      "name": "A TO Z NS DROP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/a-to-z-ns-drop-1.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-208",
+      "slug": "tah-80-10",
+      "name": "TAH 80",
+      "category": "Heart, Blood Pressure & Diabetes",
+      "image": "/images/products/tah-80-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-209",
+      "slug": "susten-sr-300mg-tab-10",
+      "name": "SUSTEN SR 300MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/susten-sr-300mg-tab-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-210",
+      "slug": "thyronorm-50mcg-tab-100",
+      "name": "THYRONORM 50MCG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/thyronorm-50mcg-tab-100.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-211",
+      "slug": "phensedyl-dx-100ml-syrup-100ml",
+      "name": "PHENSEDYL DX 100ML SYRUP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/phensedyl-dx-100ml-syrup-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-212",
+      "slug": "phensedyl-dx-60ml-syp-60ml",
+      "name": "PHENSEDYL DX 60ML SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/phensedyl-dx-60ml-syp-60ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-213",
+      "slug": "aldigesic-p-tab-15tab",
+      "name": "ALDIGESIC P TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/aldigesic-p-tab-15tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-214",
+      "slug": "omee-d-cap-20cap-20cap",
+      "name": "OMEE-D CAP 20CAP",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/omee-d-cap-20cap-20cap.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-215",
+      "slug": "neurovit-200ml-a-to-z-syp-225ml",
+      "name": "NEUROVIT 200ML A TO Z SYP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/neurovit-200ml-a-to-z-syp-225ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-216",
+      "slug": "liverhelp-ds-tab-60tab",
+      "name": "LIVERHELP DS (TAB)",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/nm-216_liverhelp-ds-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-217",
+      "slug": "megaceaclo-spas-tab-10tab",
+      "name": "MEGACEACLO SPAS TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/nm-217_megaceaclo-spas-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-218",
+      "slug": "add-app-tab-10tab",
+      "name": "ADD APP TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/add-app-tab-10tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-219",
+      "slug": "cheston-cold-tab-10tab",
+      "name": "CHESTON COLD TAB",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/cheston-cold-tab-10tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-220",
+      "slug": "rexcof-dx-nf-syp-100ml",
+      "name": "REXCOF-DX NF SYP",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/rexcof-dx-nf-syp-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-221",
+      "slug": "omnigel-10gm-oint-10gm",
+      "name": "OMNIGEL 10GM OINT",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/omnigel-10gm-oint-10gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-222",
+      "slug": "omnigel-15gm-oint-15gm",
+      "name": "OMNIGEL 15GM OINT",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/omnigel-15gm-oint-15gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-223",
+      "slug": "omnigel-spray-20gm-20gm",
+      "name": "OMNIGEL SPRAY (20GM)",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/omnigel-spray-20gm-20gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-224",
+      "slug": "omnigel-spray-35gm-2-35gm",
+      "name": "OMNIGEL SPRAY 35GM 2%",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/omnigel-spray-35gm-2-35gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-225",
+      "slug": "omnigel-30gm-oint-30gm",
+      "name": "OMNIGEL 30GM OINT",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/omnigel-30gm-oint-30gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-226",
+      "slug": "easylax-l-solution-200ml-200ml",
+      "name": "EASYLAX-L SOLUTION 200ML",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/easylax-l-solution-200ml-200ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-227",
+      "slug": "easylax-l-100ml-solution-100ml",
+      "name": "EASYLAX-L 100ML SOLUTION",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/easylax-l-100ml-solution-100ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-228",
+      "slug": "protius-chocolet-pow-200gm",
+      "name": "PROTIUS CHOCOLET POW",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/protius-chocolet-pow-200gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-229",
+      "slug": "protius-dha-vanila-pow-200gm",
+      "name": "PROTIUS DHA VANILA POW",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/protius-dha-vanila-pow-200gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-230",
+      "slug": "ultrabrite-oint-25gm",
+      "name": "ULTRABRITE OINT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/ultrabrite-oint-25gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-231",
+      "slug": "chytromac-forte-tab-20tab",
+      "name": "CHYTROMAC-FORTE TAB",
+      "category": "Pain Relief & Muscle Care",
+      "image": "/images/products/nm-231_chytromac-forte-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-232",
+      "slug": "no-scars-20gm-oint-20gm",
+      "name": "NO-SCARS 20GM OINT",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/no-scars-20gm-oint-20gm.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-233",
+      "slug": "binafide-duo-respule-4-5-2ml",
+      "name": "BINAFIDE DUO RESPULE",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/binafide-duo-respule-4-5-2ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-234",
+      "slug": "binafide-0-5mg-respule-4-5-2ml",
+      "name": "BINAFIDE-0.5MG RESPULE",
+      "category": "Cold, Cough & Respiratory",
+      "image": "/images/products/nm-234_binafide-0-5mg-respule.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-235",
+      "slug": "uva-cef-200mg-tab-10tab",
+      "name": "UVA CEF-200MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-235_uva-cef-200mg-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-236",
+      "slug": "ocid-mps-syp-170ml",
+      "name": "OCID MPS SYP",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/nm-236_ocid-mps-syp.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-237",
+      "slug": "vigora-100mg-tab-4tab",
+      "name": "VIGORA-100MG TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-237_vigora-100mg-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-238",
+      "slug": "acetynet-600-tab-10-10",
+      "name": "ACETYNET-600 TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-238_acetynet-600-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-239",
+      "slug": "clindoz-10mg-tab-10-10",
+      "name": "CLINDOZ-10MG TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-239_clindoz-10mg-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-240",
+      "slug": "hyrocare-25-tab-20-15",
+      "name": "HYROCARE-25 TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/nm-240_hyrocare-25-tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-241",
+      "slug": "livdose-ds-syp-200ml-200ml",
+      "name": "LIVDOSE-DS SYP 200ML",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/nm-241_livdose-ds-syp-200ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-242",
+      "slug": "calcitas-d3-4cap-4cap",
+      "name": "CALCITAS-D3 4CAP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/calcitas-d3-4cap-4cap.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-243",
+      "slug": "mecofol-plus-nf-cap-10cap",
+      "name": "MECOFOL+PLUS NF CAP",
+      "category": "Vitamins, Nutrition & Wellness",
+      "image": "/images/products/mecofol-plus-nf-cap-10cap.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-244",
+      "slug": "oflotas-oz-tab-10tab",
+      "name": "OFLOTAS OZ TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/oflotas-oz-tab-10tab.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-245",
+      "slug": "doo-clav-syp-with-water-30ml",
+      "name": "DOO CLAV SYP WITH WATER",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-245_doo-clav-syp-with-water.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-246",
+      "slug": "moxi-drop-eye-10ml",
+      "name": "MOXI DROP EYE",
+      "category": "Skin, Wound & First Aid",
+      "image": "/images/products/moxi-drop-eye-10ml.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-247",
+      "slug": "heplofit-tab-10-10",
+      "name": "HEPLOFIT TAB",
+      "category": "Digestive & Stomach Care",
+      "image": "/images/products/heplofit-tab-10-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-248",
+      "slug": "pegabanyl-nt-tab-10-10",
+      "name": "PEGABANYL-NT TAB",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/pegabanyl-nt-tab-10-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-249",
+      "slug": "pregabanyl-75-cap-10-10",
+      "name": "PREGABANYL-75 CAP",
+      "category": "Fever, Allergy & General Medicines",
+      "image": "/images/products/pregabanyl-75-cap-10-10.webp",
+      "hasImage": true
+    },
+    {
+      "id": "nm-250",
+      "slug": "ximeceff-o-plus-tab-10-10tab",
+      "name": "XIMECEFF-O+PLUS TAB",
+      "category": "Antibiotics & Anti-Infectives",
+      "image": "/images/products/nm-250_ximeceff-o-plus-tab.webp",
+      "hasImage": true
+    }
+  ],
+  "sections": {
+    "popular": [
+      "zandu-blam-8ml",
+      "vicks-baby-rub-10gm",
+      "hajmola-bottle-regular-120-tab",
+      "telvas-h-40-12-5mg-tab-15",
+      "zifi-200mg-tab-10",
+      "good-health-cap",
+      "dettol-125ml",
+      "navratan-oil-red-100ml",
+      "himalaya-baby-oil-200ml",
+      "sensodyne-brush",
+      "proease-napkin-small",
+      "zandu-blam-ultra-8ml-8ml",
+      "vicks-toffee-jar",
+      "hajmola-regular-jar"
+    ],
+    "spotlight": [
+      "zandu-blam-ultra-8ml-8ml",
+      "vicks-toffee-jar",
+      "hajmola-regular-jar",
+      "telmikind-h-tab-10",
+      "metrogyl-200mg-tab-15",
+      "tiger-king",
+      "dettol-60ml",
+      "d-chywanprash-spl-1kg",
+      "himalaya-baby-wipes-shishu-72pcs",
+      "sensodyne-fresh-gel-75gm",
+      "stayfree-s-cottony-xl-18-pad",
+      "tiger-balam-8gm",
+      "vicks-inhaler-1unit",
+      "hajmola-imli-160-jar-160pcs"
+    ],
+    "topSelling": [
+      "tiger-balam-8gm",
+      "vicks-inhaler-1unit",
+      "hajmola-imli-160-jar-160pcs",
+      "telmikind-h-80mg-tab-10",
+      "bactrim-ds-tab-10",
+      "thyronorm-25mg-tab-1",
+      "dettol-sanitizer-47ml",
+      "shelcal-xt-tab-15",
+      "lactogen-4no-pro-400gm",
+      "sensodyne-rapid-relif-80gm",
+      "wishper-ultra-xl-7pad",
+      "moov-oint-10gm",
+      "d-honitus-100ml",
+      "d-trifala-churana-120gm",
+      "telmikind-am-tab-10",
+      "augmentin-duo-625mg-10tab"
+    ],
+    "frequentlyOrdered": [
+      "zandu-blam-8ml",
+      "vicks-baby-rub-10gm",
+      "hajmola-bottle-regular-120-tab",
+      "telvas-h-40-12-5mg-tab-15",
+      "zifi-200mg-tab-10",
+      "good-health-cap",
+      "dettol-125ml",
+      "navratan-oil-red-100ml",
+      "himalaya-baby-oil-200ml",
+      "sensodyne-brush",
+      "proease-napkin-small",
+      "zandu-blam-ultra-8ml-8ml",
+      "vicks-toffee-jar",
+      "hajmola-regular-jar",
+      "telmikind-h-tab-10",
+      "metrogyl-200mg-tab-15"
+    ]
+  },
+  "banners": [
+    {
+      "id": "oral-care",
+      "title": "Explore Oral Care — Sensitivity Relief & Everyday Protection",
+      "image": "/assets/aistudio/Gemini_Generated_Image_ec2de91347068522_f13bbbe4.png",
+      "href": "/search?category=Oral%20Care"
+    },
+    {
+      "id": "baby-care",
+      "title": "Explore Baby Care — Shishu Baby Care Essentials",
+      "image": "/assets/aistudio/Gemini_Generated_Image_51ef8594b65cc332_2e04fcee.png",
+      "href": "/search?category=Baby%20Care%20%26%20Infant%20Nutrition"
+    },
+    {
+      "id": "skin-first-aid",
+      "title": "Explore Skin & First Aid — Everyday Care & Protection",
+      "image": "/assets/aistudio/Gemini_Generated_Image_f5e77b7ecf40bb71_9589e21f.png",
+      "href": "/search?category=Skin%2C%20Wound%20%26%20First%20Aid"
+    },
+    {
+      "id": "health-immunity",
+      "title": "Explore Health & Immunity — Daily Immunity, Nutrition & Care",
+      "image": "/assets/aistudio/Gemini_Generated_Image_8145570961156e3c_e768a2d6.png",
+      "href": "/search?category=Vitamins%2C%20Nutrition%20%26%20Wellness"
+    },
+    {
+      "id": "personal-hygiene",
+      "title": "Explore Personal Care & Hygiene — Everyday Comfort, Protection & Wellness",
+      "image": "/assets/aistudio/Gemini_Generated_Image_8d0eba6015bc37e2_26d62942.png",
+      "href": "/search?category=Personal%2C%20Feminine%20%26%20Home%20Hygiene"
+    }
+  ],
+  "qualityCards": [
+    {
+      "title": "Affordable",
+      "description": "Up to 85% lower prices",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/affordable.webp"
+    },
+    {
+      "title": "Quality Checked",
+      "description": "Sourced from WHO-GMP certified manufacturers",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/quality_checked.webp"
+    },
+    {
+      "title": "Doctor's Trust",
+      "description": "Recommended by healthcare professionals",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/doctor_trust.webp"
+    },
+    {
+      "title": "Wide Range",
+      "description": "100+ generic medicines",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/wide__range.webp"
+    }
+  ],
+  "categories": [
+    {
+      "title": "Pain Relief & Muscle Care",
+      "slug": "pain-relief-muscle-care",
+      "count": 33,
+      "image": "/images/products/zandu-blam-8ml.webp"
+    },
+    {
+      "title": "Cold, Cough & Respiratory",
+      "slug": "cold-cough-respiratory",
+      "count": 31,
+      "image": "/images/products/vicks-baby-rub-10gm.webp"
+    },
+    {
+      "title": "Digestive & Stomach Care",
+      "slug": "digestive-stomach-care",
+      "count": 33,
+      "image": "/images/products/hajmola-bottle-regular-120-tab.webp"
+    },
+    {
+      "title": "Heart, Blood Pressure & Diabetes",
+      "slug": "heart-blood-pressure-diabetes",
+      "count": 21,
+      "image": "/images/products/telvas-h-40-12-5mg-tab-15.webp"
+    },
+    {
+      "title": "Antibiotics & Anti-Infectives",
+      "slug": "antibiotics-anti-infectives",
+      "count": 19,
+      "image": "/images/products/zifi-200mg-tab-10.webp"
+    },
+    {
+      "title": "Fever, Allergy & General Medicines",
+      "slug": "fever-allergy-general-medicines",
+      "count": 36,
+      "image": "/images/products/good-health-cap.webp"
+    },
+    {
+      "title": "Skin, Wound & First Aid",
+      "slug": "skin-wound-first-aid",
+      "count": 24,
+      "image": "/images/products/dettol-125ml.webp"
+    },
+    {
+      "title": "Vitamins, Nutrition & Wellness",
+      "slug": "vitamins-nutrition-wellness",
+      "count": 20,
+      "image": "/images/products/navratan-oil-red-100ml.webp"
+    },
+    {
+      "title": "Baby Care & Infant Nutrition",
+      "slug": "baby-care-infant-nutrition",
+      "count": 11,
+      "image": "/images/products/himalaya-baby-oil-200ml.webp"
+    },
+    {
+      "title": "Oral Care",
+      "slug": "oral-care",
+      "count": 7,
+      "image": "/images/products/sensodyne-brush.webp"
+    },
+    {
+      "title": "Personal, Feminine & Home Hygiene",
+      "slug": "personal-feminine-home-hygiene",
+      "count": 10,
+      "image": "/images/products/proease-napkin-small.webp"
+    }
+  ],
+  "whyChooseCards": [
+    {
+      "title": "Affordable Generic Medicines",
+      "description": "Get quality generic medicines at affordable prices.",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/affordable.webp"
+    },
+    {
+      "title": "Quality Checked",
+      "description": "Medicines are sourced from trusted manufacturers and checked for quality.",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/quality_checked.webp"
+    },
+    {
+      "title": "Pharmacist & Doctor Support",
+      "description": "Get guidance and support from qualified pharmacy professionals when needed.",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/doctor_trust.webp"
+    },
+    {
+      "title": "Convenient Medicine Delivery",
+      "description": "Order medicines online and get them delivered to your doorstep.",
+      "image": "/d1s24u4ln0wd0i.cloudfront.net/website/new_ecom_asset/home_page/delivaery_van.webp"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Narayana Medical | Generic Medicines Online",
+  "short_name": "Narayana Medical",
+  "description": "Committed to making healthcare accessible and affordable. Count on us for genuine medicines, honest pricing, and care you can trust.",
+  "icons": [
+    {
+      "src": "/images/narayana-logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/narayana-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "in.narayanamedical",
+  "start_url": "/",
+  "theme_color": "#611D12",
+  "background_color": "#FCF9F5",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "minimal-ui"
+  ]
+}

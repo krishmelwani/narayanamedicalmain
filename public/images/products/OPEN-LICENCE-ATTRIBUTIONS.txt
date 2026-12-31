@@ -1,0 +1,37 @@
+Newly Added Product Packaging Images — Open Licence Attribution (CC BY-SA 3.0)
+
+1. nm-007_navratan-oil-green.webp (NAVRATAN OIL GREEN)
+   Source: Open Beauty Facts (barcode 8901248104906)
+   URL: https://world.openbeautyfacts.org/product/8901248104906
+   Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   Modifications: Cropped cleanly to product front box and converted to WebP.
+
+2. nm-034_allout-liquid.webp (ALLOUT LIQUID)
+   Source: Open Products Facts (barcode 8906006430624)
+   URL: https://world.openproductsfacts.org/product/8906006430624
+   Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   Modifications: Rotated upright, cropped cleanly to box, and converted to WebP.
+
+3. nm-043_lactogen-1-pro.webp (LACTOGEN 1NO. PRO)
+   Source: Open Food Facts (barcode 8901058022001)
+   URL: https://world.openfoodfacts.org/product/8901058022001
+   Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   Modifications: Cropped right edge, resized, and converted to WebP.
+
+4. nm-044_lactogen-2-pro.webp (LACTOGEN 2NO. PRO)
+   Source: Open Food Facts (barcode 8901058008906)
+   URL: https://world.openfoodfacts.org/product/8901058008906
+   Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   Modifications: Cropped cleanly to box, resized, and converted to WebP.
+
+5. nm-045_lactogen-3-pro.webp (LACTOGEN 3NO. PRO)
+   Source: Open Food Facts (barcode 8901058901627)
+   URL: https://world.openfoodfacts.org/product/8901058901627
+   Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   Modifications: Resized and converted to WebP.
+
+6. nm-069_skin-fruit.webp (SKIN FRUIT)
+   Source: Open Beauty Facts (barcode 8904035416619)
+   URL: https://world.openbeautyfacts.org/product/8904035416619
+   Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   Modifications: Cropped cleanly around product jar lid, resized, and converted to WebP.
