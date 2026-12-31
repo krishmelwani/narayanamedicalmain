@@ -1,6 +1,7 @@
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
+const { addHtmlMetadata } = require('./html-metadata.mjs');
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
@@ -10,8 +11,6 @@ app.set('trust proxy', true);
 
 const PUBLIC_DIR = path.resolve(__dirname, 'public');
 const CATALOG_PATH = path.join(PUBLIC_DIR, 'data', 'catalog.json');
-const OG_IMAGE_PATH = '/images/narayana-og-share.jpg';
-const LOGO_ICON_PATH = '/images/narayana-logo-512.png';
 
 function resolvePublicOrigin(req) {
   const rawProto = String(req.headers['x-forwarded-proto'] || req.protocol || 'http')
@@ -39,14 +38,6 @@ function resolvePublicOrigin(req) {
   return `http://localhost:${PORT}`;
 }
 
-function escapeHtmlAttr(value) {
-  return String(value)
-    .replace(/&/g, '&amp;')
-    .replace(/"/g, '&quot;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
-}
-
 function sendHtmlWithMeta(req, res, fileName) {
   const filePath = path.join(PUBLIC_DIR, fileName);
   fs.readFile(filePath, 'utf8', (err, html) => {
@@ -55,37 +46,10 @@ function sendHtmlWithMeta(req, res, fileName) {
     }
     const origin = resolvePublicOrigin(req);
     const safePath = String(req.path || '/').startsWith('/') ? req.path : `/${req.path}`;
-    const canonicalUrl = `${origin}${safePath}`;
-    const ogImageUrl = `${origin}${OG_IMAGE_PATH}`;
-    const logoUrl = `${origin}${LOGO_ICON_PATH}`;
-    const isHttps = origin.startsWith('https://');
-
-    const secureTag = isHttps
-      ? `\n  <meta property="og:image:secure_url" content="${escapeHtmlAttr(ogImageUrl)}" />`
-      : '';
-    const extraHeadTags =
-      `\n  <link rel="canonical" href="${escapeHtmlAttr(canonicalUrl)}" />` +
-      `\n  <meta property="og:url" content="${escapeHtmlAttr(canonicalUrl)}" />` +
-      secureTag;
-
-    const updated = html
-      .replaceAll(
-        '<meta property="og:image" content="/images/narayana-og-share.jpg" />',
-        `<meta property="og:image" content="${escapeHtmlAttr(ogImageUrl)}" />`
-      )
-      .replaceAll(
-        '<meta name="twitter:image" content="/images/narayana-og-share.jpg" />',
-        `<meta name="twitter:image" content="${escapeHtmlAttr(ogImageUrl)}" />`
-      )
-      .replaceAll(
-        '"logo": "/images/narayana-logo-512.png"',
-        `"logo": "${escapeHtmlAttr(logoUrl)}"`
-      )
-      .replace('</head>', `${extraHeadTags}\n</head>`);
 
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache');
-    return res.send(updated);
+    return res.send(addHtmlMetadata(html, origin, safePath));
   });
 }
 

@@ -1,0 +1,8 @@
+/about-us               /about-us.html          200
+/cart                   /cart.html              200
+/contact-us             /contact-us.html        200
+/license-details        /license-details.html  200
+/order-medicine         /order-medicine.html   200
+/order-medicine/:slug   /product.html          200
+/search                 /search.html           200
+/api/catalog            /data/catalog.json     200
