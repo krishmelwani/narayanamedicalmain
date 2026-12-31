@@ -358,7 +358,6 @@
             <a href="/order-medicine" class="${active === 'medicines' ? 'active' : ''}">Medicines</a>
             <a href="/search" class="${active === 'search' ? 'active' : ''}">Search Medicines</a>
             <a href="/cart" class="${active === 'cart' ? 'active' : ''}">Cart</a>
-            <a href="/about-us" class="${active === 'about' ? 'active' : ''}">About</a>
             <a href="/license-details" class="${active === 'license-details' ? 'active' : ''}">License Details</a>
             <a href="/contact-us" class="${active === 'contact' ? 'active' : ''}">Contact Us</a>
             <a
