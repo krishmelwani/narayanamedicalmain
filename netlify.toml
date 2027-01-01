@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  # Static assets only. The HTML templates live in views/ because Netlify serves
+  # published files before the server, which would skip the server-side rendering.
+  publish = "public"
+
+[server]
+  # Keep the HTML templates and JSON data that server.js reads at runtime. Leave
+  # out every other public/ folder: Netlify serves those files itself, and they
+  # would add about 140 MB to the server bundle.
+  includedFiles = ["views/*.html", "public/data/*.json", "!public/!(data)/**"]
