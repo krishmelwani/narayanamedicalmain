@@ -13,6 +13,7 @@ app.set('trust proxy', true);
 app.use(express.json({ limit: '64kb' }));
 
 const PUBLIC_DIR = path.resolve(__dirname, 'public');
+const VIEWS_DIR = path.resolve(__dirname, 'views');
 const CATALOG_PATH = path.join(PUBLIC_DIR, 'data', 'catalog.json');
 const REVIEWS_PATH = path.join(PUBLIC_DIR, 'data', 'google-reviews.json');
 const OG_IMAGE_PATH = '/images/narayana-og-share.jpg';
@@ -94,7 +95,7 @@ function getBootstrapDataScript() {
 }
 
 function readHtmlTemplate(fileName) {
-  const filePath = path.join(PUBLIC_DIR, fileName);
+  const filePath = path.join(VIEWS_DIR, fileName);
   const stat = fs.statSync(filePath);
   const cached = htmlTemplateCache.get(fileName);
   if (cached && cached.mtimeMs === stat.mtimeMs) {
