@@ -5,6 +5,10 @@
   const CART_KEY = 'narayana_cart_v1';
   const LANG_KEY = 'narayana_lang_v1';
 
+  const PRESCRIPTION_IMG_SRC = '/assets/aistudio/image_d8ecebc7.png';
+  const PRESCRIPTION_MAX_BYTES = 10 * 1024 * 1024;
+  const UPLOAD_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>`;
+  const RX_DOC_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>`;
   const GOOGLE_REVIEWS_URL = 'https://maps.app.goo.gl/fLkBq6AtdzvBK95m6';
   const ARROW_RIGHT_SVG = `<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12"/><path d="M11 5l5 5-5 5"/></svg>`;
   const GOOGLE_G_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>`;
@@ -14,6 +18,12 @@
   let CATALOG = null;
   let GOOGLE_REVIEWS = { profileUrl: GOOGLE_REVIEWS_URL, reviews: [] };
   let toastTimer = null;
+  let headerDocClickWired = false;
+  let searchDocClickWired = false;
+  let spaRouterWired = false;
+  let productClicksWired = false;
+  let licenseAnchorWired = false;
+  let cartChangeWired = false;
 
   const initials = (name) => {
     const parts = String(name || 'N M').trim().split(/\s+/).filter(Boolean);
@@ -284,7 +294,7 @@
               <img src="${ASSET_BASE}/icons/hamburger.svg" alt="Menu" />
             </button>
             <a href="/" class="nm-logo-link" aria-label="Narayana Medical Home">
-              <img src="${LOGO_SRC}" alt="Narayana Medical Logo" class="nm-logo-img" />
+              <img src="${LOGO_SRC}" alt="Narayana Medical Logo" class="nm-logo-img" width="1265" height="1244" decoding="sync" />
             </a>
           </div>
 
@@ -392,7 +402,13 @@
         showToast(`Language preference set to ${chosen}`);
       });
     });
-    document.addEventListener('click', () => langMenu?.classList.remove('open'));
+    if (!headerDocClickWired) {
+      headerDocClickWired = true;
+      document.addEventListener('click', () => {
+        document.getElementById('nm-lang-menu')?.classList.remove('open');
+        document.getElementById('nm-lang-toggle')?.setAttribute('aria-expanded', 'false');
+      });
+    }
 
     // Wire mobile drawer
     const drawer = document.getElementById('nm-mobile-drawer');
@@ -426,9 +442,70 @@
   const FILE_TEXT_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`;
   const EXT_LINK_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
 
+  function buildPrescriptionWhatsAppUrl() {
+    const message = [
+      'Hello Narayana Medical,',
+      '',
+      "I would like to order medicines using my doctor's prescription. Please guide me with the ordering process.",
+      '',
+      'Thank you.',
+    ].join('\n');
+    return `https://wa.me/${WHATSAPP_ORDER_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  function renderPrescriptionSectionHtml() {
+    return `
+      <section class="nm-section nm-rx-section" id="order-via-prescription" aria-labelledby="nm-rx-heading">
+        <div class="nm-rx-card">
+          <div class="nm-rx-media">
+            <img
+              src="${PRESCRIPTION_IMG_SRC}"
+              alt="Narayana Medical pharmacist ready to assist with your doctor's prescription"
+              class="nm-rx-img"
+              width="525"
+              height="693"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="nm-rx-content">
+            <h2 class="nm-rx-title" id="nm-rx-heading">Order via Prescription</h2>
+            <p class="nm-rx-copy">
+              Have a prescription from your doctor? Contact Narayana Medical on WhatsApp to enquire about the medicines you need. Our team will assist you with your order.
+            </p>
+            <a
+              href="${esc(buildPrescriptionWhatsAppUrl())}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="nm-rx-upload-btn"
+              data-rx-wa-link
+            >
+              ${WHATSAPP_SVG}
+              <span>Order via Prescription</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function wirePrescriptionSections() {
+    // Direct WhatsApp anchor requires no file upload or intermediate modal handlers.
+  }
+
   function renderFooter() {
     const footer = document.getElementById('nm-footer');
     if (!footer) return;
+
+    const categoryLinks =
+      CATALOG && Array.isArray(CATALOG.categories)
+        ? CATALOG.categories
+            .map(
+              (c) =>
+                `<a href="/search?category=${encodeURIComponent(c.title)}" class="nm-footer-cat-link">${esc(c.title)}</a>`
+            )
+            .join('')
+        : '';
 
     footer.innerHTML = `
       <div class="nm-footer-transition">
@@ -450,13 +527,21 @@
               <span class="nm-footer-brand-name">Narayana Medical</span>
             </a>
             <div class="nm-footer-brand-rule" aria-hidden="true"></div>
-            <p>Committed to making healthcare accessible and affordable. Count on us for genuine medicines, honest pricing, and care you can trust.</p>
+            <p>Narayana Medical is your neighbourhood pharmacy in Awaleshpur, Varanasi, conveniently located on Chunar Road, opposite Highway Hospital. Visit our store to explore medicines and healthcare essentials, or get in touch with our team for medicine availability and ordering assistance.</p>
+            <a href="/order-medicine#order-via-prescription" class="nm-footer-rx-btn" data-rx-anchor="#order-via-prescription">
+              ${UPLOAD_SVG}
+              <span>Upload Prescription</span>
+            </a>
           </div>
 
           <div class="nm-footer-col">
-            <h3>Narayana Medical</h3>
+            <h3>Quick Links</h3>
             <ul>
+              <li><a href="/">Home</a></li>
               <li><a href="/order-medicine">Order Medicine</a></li>
+              <li><a href="/order-medicine#order-via-prescription" data-rx-anchor="#order-via-prescription">Upload Prescription</a></li>
+              <li><a href="/search">Search Medicines</a></li>
+              <li><a href="/cart">Your Cart</a></li>
               <li><a href="/contact-us">Contact Us</a></li>
             </ul>
           </div>
@@ -484,7 +569,7 @@
           </div>
 
           <div class="nm-footer-col nm-footer-contact-col">
-            <h3>Contact</h3>
+            <h3>Contact &amp; Location</h3>
             <div class="nm-footer-contact-items">
               <div class="nm-footer-contact-item">
                 <span class="nm-footer-contact-icon">${MAP_PIN_SVG}</span>
@@ -526,6 +611,17 @@
           </div>
         </div>
 
+        ${
+          categoryLinks
+            ? `<div class="nm-footer-cats-band">
+                <div class="nm-footer-cats-inner">
+                  <h3 class="nm-footer-cats-title">Browse by Health Category</h3>
+                  <div class="nm-footer-cats-list">${categoryLinks}</div>
+                </div>
+              </div>`
+            : ''
+        }
+
         <div class="nm-footer-copy-band">
           <div class="nm-footer-bottom-inner">
             <p class="nm-footer-disclaimer">
@@ -555,14 +651,52 @@
   }
 
   function wireLicenseAnchorLinks() {
+    if (licenseAnchorWired) return;
+    licenseAnchorWired = true;
     document.addEventListener('click', (e) => {
-      const link = e.target.closest('a[data-license-anchor]');
-      if (!link) return;
-      const hash = link.getAttribute('data-license-anchor');
-      if (document.body.getAttribute('data-page') === 'license-details' && hash) {
-        e.preventDefault();
-        history.replaceState(null, '', `/license-details${hash}`);
-        scrollToSectionHash(hash, 'smooth');
+      const licLink = e.target.closest('a[data-license-anchor]');
+      if (licLink) {
+        const hash = licLink.getAttribute('data-license-anchor');
+        if (hash) {
+          e.preventDefault();
+          if (document.body.getAttribute('data-page') === 'license-details') {
+            history.replaceState(null, '', `/license-details${hash}`);
+            scrollToSectionHash(hash, 'smooth');
+          } else {
+            navigateTo(`/license-details${hash}`);
+          }
+        }
+        return;
+      }
+
+      const rxLink = e.target.closest('a[data-rx-anchor]');
+      if (rxLink) {
+        const rxTarget = document.getElementById('order-via-prescription');
+        if (rxTarget) {
+          e.preventDefault();
+          history.replaceState(null, '', `${location.pathname}#order-via-prescription`);
+          scrollToSectionHash('#order-via-prescription', 'smooth');
+          rxTarget.classList.remove('is-highlighted');
+          void rxTarget.offsetWidth;
+          rxTarget.classList.add('is-highlighted');
+          const waBtn = rxTarget.querySelector('[data-rx-wa-link]');
+          if (waBtn) {
+            window.setTimeout(() => waBtn.focus({ preventScroll: true }), 420);
+          }
+        } else {
+          e.preventDefault();
+          navigateTo(rxLink.getAttribute('href') || '/order-medicine#order-via-prescription');
+        }
+        return;
+      }
+
+      const sectionLink = e.target.closest('a[data-home-scroll]');
+      if (sectionLink) {
+        const hash = sectionLink.getAttribute('data-home-scroll');
+        if (hash && document.getElementById(hash.slice(1))) {
+          e.preventDefault();
+          scrollToSectionHash(hash, 'smooth');
+        }
       }
     });
   }
@@ -635,7 +769,8 @@
       form.addEventListener('submit', (e) => {
         e.preventDefault();
         const q = input.value.trim();
-        location.href = q ? `/search?q=${encodeURIComponent(q)}` : '/search';
+        if (dropdown) dropdown.classList.remove('open');
+        navigateTo(q ? `/search?q=${encodeURIComponent(q)}` : '/search');
       });
 
       if (!dropdown) return;
@@ -663,11 +798,18 @@
         }
         dropdown.classList.add('open');
       });
-
-      document.addEventListener('click', (e) => {
-        if (!form.parentElement.contains(e.target)) dropdown.classList.remove('open');
-      });
     });
+
+    if (!searchDocClickWired) {
+      searchDocClickWired = true;
+      document.addEventListener('click', (e) => {
+        document.querySelectorAll('[data-search-dropdown].open').forEach((dd) => {
+          if (!dd.parentElement || !dd.parentElement.contains(e.target)) {
+            dd.classList.remove('open');
+          }
+        });
+      });
+    }
   }
 
   const HERO_PERSON_IMG = '/assets/aistudio/image_80ede639.png';
@@ -760,7 +902,7 @@
     return suggestions;
   }
 
-  function renderSearchHeroHtml() {
+  function renderSearchHeroHtml(headingText = 'Narayana Medical – Your Trusted Pharmacy in Varanasi') {
     const suggestions = getHeroSearchSuggestions();
     const firstWord = suggestions[0] || '';
     return `
@@ -770,12 +912,17 @@
           <div class="nm-hero-media">
             <img
               src="${HERO_PERSON_IMG}"
-              alt="Narayana Medical trusted healthcare representative"
+              alt="Narayana Medical trusted pharmacy representative in Varanasi"
               class="nm-hero-person"
+              width="320"
+              height="319"
+              loading="eager"
+              decoding="sync"
+              fetchpriority="high"
             />
           </div>
           <div class="nm-hero-content">
-            <h1 class="nm-hero-split-title">Say GoodBye to high medicine prices</h1>
+            <h1 class="nm-hero-split-title">${esc(headingText)}</h1>
             <div class="nm-hero-search-wrap nm-hero-split-search">
               <form class="nm-search-form nm-hero-pill-form" data-search-form action="/search" method="GET">
                 <span class="nm-hero-search-lead-icon" aria-hidden="true">${SEARCH_BTN_ICON_SVG}</span>
@@ -1229,7 +1376,8 @@
   }
 
   function wireProductClicks(container = document) {
-    if (!container) return;
+    if (!container || productClicksWired) return;
+    productClicksWired = true;
     container.addEventListener('click', (e) => {
       const findProduct = (slug) =>
         (CATALOG && CATALOG.products.find((x) => x.slug === slug)) ||
@@ -1272,14 +1420,15 @@
     const spotlight = pick(CATALOG.sections.spotlight).slice(0, 14);
     const topSelling = pick(CATALOG.sections.topSelling).slice(0, 16);
 
-    const carouselSection = (title, sectionKey, items) => `
-      <section class="nm-section">
+    const carouselSection = (title, sectionKey, items, extraId = '', extraBarHtml = '') => `
+      <section class="nm-section"${extraId ? ` id="${esc(extraId)}"` : ''}>
         <div class="nm-section-head">
           <h2 class="nm-section-title">${esc(title)}</h2>
           <a href="/search?section=${encodeURIComponent(sectionKey)}" class="nm-view-all">
             View All ${ARROW_RIGHT_SVG}
           </a>
         </div>
+        ${extraBarHtml}
         <div class="nm-product-row-wrap">
           <button type="button" class="nm-carousel-btn prev" data-scroll-row="row-${sectionKey}" data-dir="-1" aria-label="Scroll left">&lsaquo;</button>
           <div class="nm-product-row" id="row-${sectionKey}">
@@ -1290,13 +1439,26 @@
       </section>
     `;
 
+    const spotlightNavHtml = `
+      <div class="nm-spotlight-nav" role="navigation" aria-label="Medicine browsing shortcuts">
+        <a href="#popular-medicines" class="nm-spotlight-nav-btn" data-home-scroll="#popular-medicines">
+          <span>Popular Medicines &amp; Products</span>
+          ${ARROW_RIGHT_SVG}
+        </a>
+        <a href="#browse-categories" class="nm-spotlight-nav-btn nm-spotlight-nav-btn-alt" data-home-scroll="#browse-categories">
+          <span>Browse by Health Category</span>
+          ${ARROW_RIGHT_SVG}
+        </a>
+      </div>
+    `;
+
     root.innerHTML = `
       ${renderSearchHeroHtml()}
 
       <section class="nm-section">
         <div class="nm-quality-head">
-          <h2 class="nm-section-title">Quality Generic Medicines from WHO-GMP Certified Manufacturers</h2>
-          <p class="nm-section-subtitle">Affordable medicines with the same active ingredients as their branded alternatives.</p>
+          <h2 class="nm-section-title">Quality Medicines &amp; Healthcare Essentials in Varanasi</h2>
+          <p class="nm-section-subtitle">A trusted medical store and pharmacy in Awaleshpur serving Akhari, Amara and nearby areas as a medical shop and chemist shop on Chunar Road, in front of Highway Hospital, Varanasi.</p>
         </div>
         <div class="nm-quality-grid">
           ${CATALOG.qualityCards
@@ -1314,11 +1476,13 @@
 
       ${renderPosterCarouselHtml('nm-home-posters')}
 
-      ${carouselSection('Popular Medicines & Products', 'popular', popular)}
+      ${renderPrescriptionSectionHtml()}
 
-      <section class="nm-section">
+      ${carouselSection('Popular Medicines & Products', 'popular', popular, 'popular-medicines')}
+
+      <section class="nm-section" id="browse-categories">
         <div class="nm-section-head">
-          <h2 class="nm-section-title">Browse by health categories</h2>
+          <h2 class="nm-section-title">Browse by Health Category</h2>
         </div>
         <div class="nm-category-grid">
           ${CATALOG.categories
@@ -1327,14 +1491,13 @@
               <a href="/search?category=${encodeURIComponent(c.title)}" class="nm-category-card">
                 ${c.image ? `<img src="${esc(c.image)}" alt="${esc(c.title)}" loading="lazy" decoding="async" data-img-fallback="category" data-fallback-name="${esc(c.title)}" />` : `<div class="nm-cat-img-pending">${esc(initials(c.title))}</div>`}
                 <span>${esc(c.title)}</span>
-                <small class="nm-category-count">${CATALOG.products.filter((p) => p.category === c.title).length} items</small>
               </a>`
             )
             .join('')}
         </div>
       </section>
 
-      ${carouselSection('In the spotlight', 'spotlight', spotlight)}
+      ${carouselSection('In the spotlight', 'spotlight', spotlight, 'in-the-spotlight', spotlightNavHtml)}
       ${carouselSection('Featured Catalogue', 'topSelling', topSelling)}
 
       <section class="nm-section">
@@ -1350,7 +1513,7 @@
           </div>
           <div class="nm-why-content">
             <h2 class="nm-section-title">Why Choose Narayana Medical?</h2>
-            <p class="nm-section-subtitle">Narayana Medical is committed to making quality healthcare more affordable and accessible with genuine generic medicines and trusted pharmacy support.</p>
+            <p class="nm-section-subtitle">Narayana Medical is a licensed medical store in Varanasi, committed to making healthcare accessible with genuine medicines, registered pharmacist guidance and dependable local service.</p>
             <div class="nm-why-grid">
               ${CATALOG.whyChooseCards
                 .map(
@@ -1372,7 +1535,7 @@
 
     wireSearchBars();
     wireAnimatedPlaceholders(root);
-
+    wirePrescriptionSections(root);
     wirePosterCarousels(root);
 
     // Horizontal product row scroll arrows
@@ -1530,18 +1693,17 @@
 
     const categoryChipsHtml = `
       <div class="nm-cat-chips" id="nm-om-chips" role="tablist" aria-label="Product categories">
-        <button type="button" class="nm-cat-chip active" data-om-cat="">All (${allProducts.length})</button>
+        <button type="button" class="nm-cat-chip active" data-om-cat="">All</button>
         ${CATALOG.categories
-          .map((c) => {
-            const cnt = allProducts.filter((p) => p.category === c.title).length;
-            return `<button type="button" class="nm-cat-chip" data-om-cat="${esc(c.title)}">${esc(c.title)} (${cnt})</button>`;
-          })
+          .map(
+            (c) => `<button type="button" class="nm-cat-chip" data-om-cat="${esc(c.title)}">${esc(c.title)}</button>`
+          )
           .join('')}
       </div>
     `;
 
     root.innerHTML = `
-      ${renderSearchHeroHtml()}
+      ${renderSearchHeroHtml('Medicines & Healthcare Products')}
 
       <section class="nm-section">
         <div class="nm-action-cards-3">
@@ -1555,7 +1717,7 @@
           <a href="#all-medicines" class="nm-action-card">
             <img src="${ASSET_BASE}/icons/refill_order_purple.svg" alt="Browse categories" />
             <div>
-              <h3>Browse ${CATALOG.categories.length} Categories</h3>
+              <h3>Browse Health Categories</h3>
               <span>View Catalogue &rarr;</span>
             </div>
           </a>
@@ -1579,9 +1741,12 @@
 
       ${renderPosterCarouselHtml('nm-medicines-posters')}
 
+      ${renderPrescriptionSectionHtml()}
+
       <section class="nm-section" id="all-medicines">
-        <div class="nm-section-head">
-          <h2 class="nm-section-title" id="nm-om-heading">All Products (${allProducts.length})</h2>
+        <div class="nm-section-head" style="flex-direction:column;align-items:flex-start;gap:6px">
+          <h2 class="nm-section-title" id="nm-om-heading">All Products</h2>
+          <p class="nm-section-subtitle" style="margin:0">Browse pain relief medicines, cold and cough medicines, fever and allergy medicines, acidity and gas medicines, blood pressure medicines and everyday healthcare products. Search by name or enquire on WhatsApp to check medicine availability.</p>
         </div>
         ${categoryChipsHtml}
         <div class="nm-product-grid" id="nm-om-grid">
@@ -1592,6 +1757,7 @@
 
     wireSearchBars();
     wireAnimatedPlaceholders(root);
+    wirePrescriptionSections(root);
     wirePosterCarousels(root);
 
     const chips = [...root.querySelectorAll('[data-om-cat]')];
@@ -1602,7 +1768,7 @@
         const cat = btn.getAttribute('data-om-cat');
         chips.forEach((b) => b.classList.toggle('active', b === btn));
         const filtered = cat ? allProducts.filter((p) => p.category === cat) : allProducts;
-        if (heading) heading.textContent = `${cat || 'All Products'} (${filtered.length})`;
+        if (heading) heading.textContent = cat || 'All Products';
         if (grid) grid.innerHTML = filtered.map(productCardHtml).join('');
       });
     });
@@ -1628,7 +1794,14 @@
       return;
     }
 
-    document.title = `${p.name} | Narayana Medical`;
+    document.title = `${p.name} | Narayana Medical Varanasi`;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute(
+        'content',
+        `Check availability of ${p.name}${p.category ? ` (${p.category})` : ''} at Narayana Medical in Awaleshpur, Akhari, Chunar Road, Varanasi and enquire on WhatsApp.`
+      );
+    }
     const related = CATALOG.products
       .filter((x) => x.slug !== p.slug && x.category === p.category)
       .slice(0, 6);
@@ -1714,12 +1887,12 @@
         </form>
 
         <div class="nm-cat-chips" role="navigation" aria-label="Filter by category">
-          <a href="/search" class="nm-cat-chip ${!category && !q && !section ? 'active' : ''}">All (${CATALOG.products.length})</a>
+          <a href="/search" class="nm-cat-chip ${!category && !q && !section ? 'active' : ''}">All</a>
           ${CATALOG.categories
-            .map((c) => {
-              const cnt = CATALOG.products.filter((p) => p.category === c.title).length;
-              return `<a href="/search?category=${encodeURIComponent(c.title)}" class="nm-cat-chip ${category === c.title ? 'active' : ''}">${esc(c.title)} (${cnt})</a>`;
-            })
+            .map(
+              (c) =>
+                `<a href="/search?category=${encodeURIComponent(c.title)}" class="nm-cat-chip ${category === c.title ? 'active' : ''}">${esc(c.title)}</a>`
+            )
             .join('')}
         </div>
 
@@ -1879,10 +2052,10 @@
       <section class="nm-section" style="max-width:860px">
         <h1 class="nm-section-title" style="font-size:28px;margin-bottom:14px">About Narayana Medical</h1>
         <p style="font-size:15px;line-height:24px;color:#3B302B;margin-bottom:14px">
-          Narayana Medical is dedicated to helping customers discover affordable, quality generic medicines manufactured by WHO-GMP certified facilities.
+          Narayana Medical is a licensed medical store and pharmacy located at Amara, Chunar Road, in front of Highway Hospital, Chauraha, Awaleshpur, Akhari, Varanasi, Uttar Pradesh 221106.
         </p>
         <p style="font-size:15px;line-height:24px;color:#3B302B;margin-bottom:22px">
-          Browse our verified medicine and healthcare catalogue, search products by name, and explore organised health categories.
+          Explore our medicines and healthcare essentials catalogue, check product availability, view our <a href="/license-details" style="color:#611D12;text-decoration:underline">pharmacy license and registered pharmacist details</a>, or <a href="/contact-us" style="color:#611D12;text-decoration:underline">contact us</a> for assistance on WhatsApp.
         </p>
         <a href="/order-medicine" class="nm-btn-primary">Browse Medicines</a>
       </section>
@@ -1906,7 +2079,7 @@
           </p>
           <h1 class="nm-contact-hero-title">Get in Touch with Narayana Medical</h1>
           <p class="nm-contact-hero-sub">
-            We're here to help. Reach out to us for medicine enquiries, pharmacy information or any assistance you need.
+            Visit our medical store in Awaleshpur, near Akhari, Varanasi, located on Chunar Road in front of Highway Hospital, or reach out for medicine availability and pharmacy assistance.
           </p>
         </div>
       </section>
@@ -2420,39 +2593,103 @@
     `;
   }
 
-  /* ===== BOOTSTRAP ===== */
-  async function init() {
-    wireImageFallbacks();
-    renderHeader();
-    renderFloatingWhatsApp();
-    wireLicenseAnchorLinks();
-    try {
-      const [catRes, revRes] = await Promise.all([
-        fetch('/data/catalog.json'),
-        fetch('/data/google-reviews.json').catch(() => null),
-      ]);
-      CATALOG = await catRes.json();
-      if (revRes && revRes.ok) {
-        GOOGLE_REVIEWS = await revRes.json();
-      }
-    } catch (err) {
-      console.error('Failed to load catalog:', err);
-      const pageType = document.body.getAttribute('data-page');
-      renderFooter();
-      if (pageType === 'license-details') {
-        renderLicenseDetails();
-        if (location.hash) setTimeout(() => scrollToSectionHash(location.hash, 'smooth'), 80);
-        return;
-      }
-      const root = document.getElementById('nm-page');
-      if (root) root.innerHTML = `<section class="nm-section"><div class="nm-empty-state"><p>Could not load local catalogue data.</p></div></section>`;
-      return;
+  /* ===== CLIENT-SIDE ROUTER (SMOOTH NAVIGATION WITHOUT FULL RELOADS) ===== */
+  const PAGE_META = {
+    home: {
+      title: 'Narayana Medical | Medical Store & Pharmacy in Varanasi',
+      description:
+        'Visit Narayana Medical, a medical store and pharmacy in Varanasi, Uttar Pradesh. Explore medicines and healthcare products, check availability and contact our pharmacy for assistance.',
+    },
+    'order-medicine': {
+      title: 'Order Medicine Online in Varanasi | Narayana Medical',
+      description:
+        "Browse Narayana Medical's medicine store in Varanasi by health category, check medicine availability, upload a prescription or enquire on WhatsApp.",
+    },
+    contact: {
+      title: 'Contact Narayana Medical | Pharmacy on Chunar Road, Varanasi',
+      description:
+        'Contact Narayana Medical in Awaleshpur, near Akhari and Highway Hospital on Chunar Road, Varanasi (221106). Call or WhatsApp +91 7309123098 for enquiries.',
+    },
+    'license-details': {
+      title: 'License Details & Pharmacist | Narayana Medical Varanasi',
+      description:
+        'View official Form 20 & Form 21 retail drug licences, GST registration and registered pharmacist details for Narayana Medical, Varanasi.',
+    },
+    about: {
+      title: 'About Narayana Medical | Chemist in Awaleshpur, Varanasi',
+      description:
+        'Learn about Narayana Medical, a licensed chemist shop and medical store on Chunar Road in Awaleshpur, Akhari, Varanasi providing genuine medicines.',
+    },
+    search: {
+      title: 'Search Medicines & Healthcare Products | Narayana Medical',
+      description:
+        "Search Narayana Medical's pharmacy catalogue in Varanasi by medicine name, brand or health category.",
+    },
+    cart: {
+      title: 'Your Medicine Order Cart | Narayana Medical Varanasi',
+      description:
+        'Review your selected medicines and healthcare products and send your order enquiry to Narayana Medical in Varanasi via WhatsApp.',
+    },
+  };
+
+  function resolvePageTypeFromPath(pathname) {
+    const clean = String(pathname || '/').replace(/\/+$/, '') || '/';
+    if (clean === '/' || clean === '/index.html') return 'home';
+    if (clean === '/order-medicine' || clean === '/order-medicine.html') return 'order-medicine';
+    if (clean.startsWith('/order-medicine/')) return 'product';
+    if (clean === '/search' || clean === '/search.html') return 'search';
+    if (clean === '/cart' || clean === '/cart.html') return 'cart';
+    if (clean === '/about-us' || clean === '/about-us.html') return 'about';
+    if (clean === '/contact-us' || clean === '/contact-us.html') return 'contact';
+    if (clean === '/license-details' || clean === '/license-details.html') return 'license-details';
+    return null;
+  }
+
+  function updateActiveNavLinks() {
+    const active = currentPageKey();
+    const mapHrefToKey = (href) => {
+      if (!href) return '';
+      if (href === '/') return 'home';
+      if (href.startsWith('/order-medicine')) return 'medicines';
+      if (href.startsWith('/search')) return 'search';
+      if (href.startsWith('/cart')) return 'cart';
+      if (href.startsWith('/license-details')) return 'license-details';
+      if (href.startsWith('/contact-us')) return 'contact';
+      return '';
+    };
+    document.querySelectorAll('.nm-nav-links a, .nm-mobile-nav a').forEach((link) => {
+      const href = link.getAttribute('href') || '';
+      if (/^https?:\/\//i.test(href)) return;
+      link.classList.toggle('active', mapHrefToKey(href) === active);
+    });
+  }
+
+  function syncHeadMetaForPage(pageType) {
+    const meta = PAGE_META[pageType];
+    if (meta) {
+      document.title = meta.title;
+      const descEl = document.querySelector('meta[name="description"]');
+      if (descEl) descEl.setAttribute('content', meta.description);
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute('content', meta.title);
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute('content', meta.description);
     }
+    const cleanPath = location.pathname === '/index.html' ? '/' : location.pathname.replace(/\/+$/, '') || '/';
+    const canonicalUrl = `${location.origin}${cleanPath}`;
+    const canonEl = document.querySelector('link[rel="canonical"]');
+    if (canonEl) canonEl.setAttribute('href', canonicalUrl);
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
+  }
 
-    renderFooter();
-    wireSearchBars();
+  function renderPageByType(pageType) {
+    clearHeroPlaceholderTimers();
+    clearPosterCarouselTimers();
 
-    const pageType = document.body.getAttribute('data-page');
+    document.body.setAttribute('data-page', pageType);
+    updateActiveNavLinks();
+
     if (pageType === 'home') renderHome();
     else if (pageType === 'order-medicine') renderOrderMedicine();
     else if (pageType === 'product') renderProductDetail();
@@ -2460,20 +2697,181 @@
     else if (pageType === 'cart') renderCart();
     else if (pageType === 'about') renderAbout();
     else if (pageType === 'contact') renderContact();
-    else if (pageType === 'license-details') {
-      renderLicenseDetails();
-      if (location.hash) {
-        requestAnimationFrame(() => setTimeout(() => scrollToSectionHash(location.hash, 'smooth'), 80));
-      }
+    else if (pageType === 'license-details') renderLicenseDetails();
+
+    syncHeadMetaForPage(pageType);
+  }
+
+  function handleHashAfterRender(hash, behavior = 'smooth') {
+    if (!hash || hash.length < 2) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
     }
-
-    wireProductClicks(document.getElementById('nm-page'));
-
-    window.addEventListener('nm:cart-change', () => {
-      if (pageType === 'cart') renderCart();
-      else syncProductControls();
+    const target = document.getElementById(hash.slice(1));
+    if (!target) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+    requestAnimationFrame(() => {
+      scrollToSectionHash(hash, behavior);
+      if (hash === '#order-via-prescription') {
+        target.classList.remove('is-highlighted');
+        void target.offsetWidth;
+        target.classList.add('is-highlighted');
+      }
     });
   }
 
-  document.addEventListener('DOMContentLoaded', init);
+  function navigateTo(rawHref, options = {}) {
+    const pushState = options.pushState !== false;
+    let url;
+    try {
+      url = new URL(rawHref, location.origin);
+    } catch (_err) {
+      return;
+    }
+    if (url.origin !== location.origin) {
+      location.href = url.href;
+      return;
+    }
+    const pageType = resolvePageTypeFromPath(url.pathname);
+    if (!pageType) {
+      location.href = url.href;
+      return;
+    }
+
+    // Close open overlays / menus before switching content
+    document.getElementById('nm-mobile-drawer')?.classList.remove('open');
+    document.getElementById('nm-lang-menu')?.classList.remove('open');
+    document.getElementById('nm-lang-toggle')?.setAttribute('aria-expanded', 'false');
+    document.querySelectorAll('[data-search-dropdown].open').forEach((dd) => dd.classList.remove('open'));
+
+    const nextFull = `${url.pathname}${url.search}${url.hash}`;
+    const currFull = `${location.pathname}${location.search}${location.hash}`;
+    if (nextFull === currFull && pushState) {
+      handleHashAfterRender(url.hash, 'smooth');
+      return;
+    }
+
+    if (pushState) {
+      history.pushState({ nmSpa: true }, '', nextFull);
+    }
+
+    renderPageByType(pageType);
+    handleHashAfterRender(url.hash, url.hash ? 'smooth' : 'instant');
+  }
+
+  function wireSpaRouter() {
+    if (spaRouterWired) return;
+    spaRouterWired = true;
+
+    document.addEventListener('click', (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const anchor = e.target.closest('a[href]');
+      if (!anchor) return;
+      if (
+        anchor.hasAttribute('download') ||
+        anchor.hasAttribute('data-no-spa') ||
+        anchor.hasAttribute('data-license-anchor') ||
+        anchor.hasAttribute('data-rx-anchor') ||
+        anchor.hasAttribute('data-home-scroll')
+      ) {
+        return;
+      }
+      const target = anchor.getAttribute('target');
+      if (target && target !== '_self') return;
+      const rawHref = anchor.getAttribute('href') || '';
+      if (!rawHref || rawHref.startsWith('#') || /^(mailto:|tel:|javascript:)/i.test(rawHref)) return;
+
+      let url;
+      try {
+        url = new URL(rawHref, location.origin);
+      } catch (_err) {
+        return;
+      }
+      if (url.origin !== location.origin) return;
+      if (url.pathname.startsWith('/api/') || /\.(pdf|png|jpe?g|webp|svg|ico)$/i.test(url.pathname)) return;
+      if (!resolvePageTypeFromPath(url.pathname)) return;
+
+      e.preventDefault();
+      navigateTo(url.pathname + url.search + url.hash);
+    });
+
+    window.addEventListener('popstate', () => {
+      const nextType = resolvePageTypeFromPath(location.pathname);
+      if (!nextType) {
+        location.reload();
+        return;
+      }
+      document.getElementById('nm-mobile-drawer')?.classList.remove('open');
+      document.querySelectorAll('[data-search-dropdown].open').forEach((dd) => dd.classList.remove('open'));
+      renderPageByType(nextType);
+      handleHashAfterRender(location.hash, 'instant');
+    });
+  }
+
+  /* ===== BOOTSTRAP ===== */
+  async function init() {
+    wireImageFallbacks();
+    renderHeader();
+    renderFloatingWhatsApp();
+    wireLicenseAnchorLinks();
+    wireSpaRouter();
+
+    const boot = window.__NM_DATA__;
+    if (boot && boot.catalog && Array.isArray(boot.catalog.products)) {
+      CATALOG = boot.catalog;
+      if (boot.reviews && typeof boot.reviews === 'object') {
+        GOOGLE_REVIEWS = boot.reviews;
+      }
+    } else {
+      try {
+        const [catRes, revRes] = await Promise.all([
+          fetch('/data/catalog.json'),
+          fetch('/data/google-reviews.json').catch(() => null),
+        ]);
+        CATALOG = await catRes.json();
+        if (revRes && revRes.ok) {
+          GOOGLE_REVIEWS = await revRes.json();
+        }
+      } catch (err) {
+        console.error('Failed to load catalog:', err);
+        const pageType = document.body.getAttribute('data-page');
+        renderFooter();
+        if (pageType === 'license-details') {
+          renderLicenseDetails();
+          if (location.hash) requestAnimationFrame(() => scrollToSectionHash(location.hash, 'instant'));
+          return;
+        }
+        const root = document.getElementById('nm-page');
+        if (root) root.innerHTML = `<section class="nm-section"><div class="nm-empty-state"><p>Could not load local catalogue data.</p></div></section>`;
+        return;
+      }
+    }
+
+    renderFooter();
+    wireSearchBars();
+    wireProductClicks(document.getElementById('nm-page'));
+
+    const pageType = document.body.getAttribute('data-page') || resolvePageTypeFromPath(location.pathname) || 'home';
+    renderPageByType(pageType);
+
+    if (location.hash && document.getElementById(location.hash.slice(1))) {
+      handleHashAfterRender(location.hash, 'instant');
+    }
+
+    if (!cartChangeWired) {
+      cartChangeWired = true;
+      window.addEventListener('nm:cart-change', () => {
+        if (document.body.getAttribute('data-page') === 'cart') renderCart();
+        else syncProductControls();
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
